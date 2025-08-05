@@ -1,0 +1,827 @@
+A Brief History of C 
+C Is a Middle-Level Language 
+C Is a Structured Language 
+C Is a Programmer's Language 
+Compilers Vs. Interpreters 
+The Form of a C Program 
+The Library and Linking 
+Separate Compilation 
+Compiling a C Program 
+C's Memory Map 
+C Vs. C++ 
+Review of Terms 
+
+Page vi
+
+
+Expressions
+
+
+
+The Basic Data Types 
+Modifying the Basic Types 
+Identifier Names 
+Variables 
+Where Variables Are Declared 
+Local Variables 
+Formal Parameters 
+Global Variables 
+The Four C Scopes 
+Type Qualifiers 
+const 
+volatile 
+Storage Class Specifiers 
+extern 
+static Variables 
+register Variables 
+Variable Initializations 
+Constants 
+Hexadecimal and Octal Constants 
+String Constants 
+Backslash Character Constants 
+
+Operators 
+The Assignment Operator 
+Arithmetic Operators 
+The Increment and Decrement Operators 
+Relational and Logical Operators 
+Bitwise Operators 
+The ? Operator 
+The & and * Pointer Operators 
+The Compile-Time Operator sizeof 
+The Comma Operator 
+The Dot (.) and Arrow (–>) Operators 
+The [ ] and ( ) Operators 
+Precedence Summary 
+Expressions 
+Order of Evaluation 
+Type Conversion in Expressions 
+Casts 
+Spacing and Parentheses 
+
+Statements
+
+
+
+True and False in C 
+
+Page vii
+
+Selection Statements 
+if 
+Nested ifs 
+The if-else-if Ladder 
+The ? Alternative 
+The Conditional Expression 
+switch 
+Nested switch Statements 
+Iteration Statements 
+The for Loop 
+for Loop Variations 
+The Infinite Loop 
+for Loops with No Bodies 
+Declaring Variables within a for Loop 
+The while Loop 
+The do-while Loop 
+Jump Statements 
+The return Statement 
+The goto Statement 
+The break Statement 
+The exit( ) Function 
+The continue Statement 
+Expression Statements 
+
+Block Statements 
+
+Arrays and Strings
+
+
+
+Single-Dimension Arrays 
+Generating a Pointer to an Array 
+Passing Single-Dimension Arrays to Functions 
+Strings 
+Two-Dimensional Arrays 
+Arrays of Strings 
+Multidimensional Arrays 
+Indexing Pointers 
+Array Initialization 
+Unsized Array Initializations 
+Variable-Length Arrays 
+A Tic-Tac-Toe Example 
+
+Pointers
+
+
+
+What Are Pointers? 
+Pointer Variables 
+The Pointer Operators 
+
+Page viii
+
+Pointer Expressions 
+Pointer Assignments 
+Pointer Conversions 
+Pointer Arithmetic 
+Pointer Comparisons 
+Pointers and Arrays 
+Arrays of Pointers 
+Multiple Indirection 
+Initializing Pointers 
+Pointers to Functions 
+C's Dynamic Allocation Functions 
+Dynamically Allocated Arrays 
+restrict-Qualified Pointers 
+Problems with Pointers 
+
+Functions
+
+
+
+The General Form of a Function 
+Understanding the Scope of a Function 
+Function Arguments 
+Call by Value, Call by Reference 
+Creating a Call by Reference 
+Calling Functions with Arrays 
+argc and argv— Arguments to main( ) 
+
+TEAMFLY
+
+Team-Fly®
+
+The return Statement 
+Returning from a Function 
+Returning Values 
+Returning Pointers 
+Functions of Type void 
+What Does main( ) Return? 
+Recursion 
+Function Prototypes 
+Old-Style Function Declarations 
+Standard Library Function Prototypes 
+Declaring Variable Length Parameter Lists 
+The ''Implicit int" Rule 
+Old-Style Vs. Modern Function Parameter Declarations 
+The inline Keyword 
+
+Structures, Unions, Enumerations, and typedef
+
+
+
+Structures 
+Accessing Structure Members 
+Structure Assignments 
+
+Page ix
+
+Arrays of Structures 
+A Mailing List Example 
+Passing Structures to Functions 
+Passing Structure Members to Functions 
+Passing Entire Structures to Functions 
+Structure Pointers 
+Declaring a Structure Pointer 
+Using Structure Pointers 
+Arrays and Structures within Structures 
+Unions 
+Bit-Fields 
+Enumerations 
+An Important Difference between C and C++ 
+Using sizeof to Ensure Portability 
+typedef 
+
+Console I/O
+
+
+
+Reading and Writing Characters 
+A Problem with getchar( ) 
+Alternatives to getchar( ) 
+Reading and Writing Strings 
+Formatted Console I/O 
+printf( ) 
+
+Printing Characters 
+Printing Numbers 
+Displaying an Address 
+The %n Specifier 
+Format Modifiers 
+The Minimum Field Width Specifier 
+The Precision Specifier 
+Justifying Output 
+Handling Other Data Types 
+The * and # Modifiers 
+scanf( ) 
+Format Specifiers 
+Inputting Numbers 
+Inputting Unsigned Integers 
+Reading Individual Characters Using scanf
+( )
+
+
+
+Reading Strings 
+Inputting an Address 
+The %n Specifier 
+Using a Scanset 
+Discarding Unwanted White Space 
+
+Page x
+
+Non-White-Space Characters in the Control String 
+You Must Pass scanf( ) Addresses 
+Format Modifiers 
+Suppressing Input 
+
+File I/O
+
+
+
+C vs. C++ File I/O 
+Standard C Vs. Unix File I/O 
+Streams and Files 
+Streams 
+Files 
+File System Basics 
+The File Pointer 
+Opening a File 
+Closing a File 
+Writing a Character 
+Reading a Character 
+Using fopen( ), getc( ), putc( ), and fclose( ) 
+Using feof( ) 
+Working with Strings: fputs( ) and fgets( ) 
+rewind( ) 
+ferror( ) 
+Erasing Files 
+
+Flushing a Stream 
+fread( ) and fwrite( ) 
+Using fread( ) and fwrite( ) 
+fseek( ) and Random-Access 
+fprintf( ) and fscanf( ) 
+The Standard Streams 
+The Console I/O Connection 
+Using freopen( ) to Redirect the Standard Streams 
+
+The Preprocessor and Comments
+
+
+
+The Preprocessor 
+#define 
+Defining Function-like Macros 
+#error 
+#include 
+Conditional Compilation Directives 
+#if, #else, #elif, and #endif 
+#ifdef and #ifndef 
+#undef 
+Using defined 
+#line 
+
+Page xi
+
+#pragma 
+The # and ## Preprocessor Operators 
+Predefined Macro Names 
+Comments 
+Single-Line Comments 
+Part II
+The C Standard
+
+C
+
+
+
+C Vs. C: An Overview 
+Features Added 
+Features Removed 
+Features Changed 
+restrict-Qualified Pointers 
+inline 
+New Built-in Data Types 
+_Bool 
+_Complex and _Imaginary 
+The long long Integer Types 
+Array Enhancements 
+Variable-Length Arrays 
+Use of Type Qualifiers in an Array Declaration 
+Single-Line Comments 
+Interspersed Code and Declarations 
+
+Preprocessor Changes 
+Variable Argument Lists 
+The _Pragma Operator 
+Built-in Pragmas 
+Additional Built-in Macros 
+Declaring Variables within a for Loop 
+Compound Literals 
+Flexible Array Structure Members 
+Designated Initializers 
+Additions to the printf( ) and scanf( ) Family of Functions 
+New Libraries in C 
+The _ _func_ _ Predefined Identifier 
+Increased Translation Limits 
+Implicit int No Longer Supported 
+Implicit Function Declarations Have Been Removed 
+Restrictions on return 
+Extended Integer Types 
+Changes to the Integer Promotion Rules 
+
+Page xii
+
+Part III
+The C Standard Library
+
+Linking, Libraries, and Headers
+
+
+
+The Linker 
+Separate Compilation 
+Relocatable Vs. Absolute Code 
+Linking with Overlays 
+Linking with DLLs 
+The C Standard Library 
+Library Files Vs. Object Files 
+Headers 
+Macros in Headers 
+Redefinition of Library Functions 
+
+I/O Functions
+
+
+
+clearerr 
+fclose 
+feof 
+ferror 
+fflush 
+fgetc 
+fgetpos 
+fgets 
+
+fopen 
+fprintf 
+fputc 
+fputs 
+fread 
+freopen 
+fscanf 
+fseek 
+fsetpos 
+ftell 
+fwrite 
+getc 
+getchar 
+gets 
+perror 
+printf 
+Format Modifiers for printf( ) Added by C 
+putc 
+putchar 
+puts 
+
+Page xiii
+
+remove 
+rename 
+rewind 
+scanf 
+Format Modifiers for scanf( ) Added by C 
+setbuf 
+setvbuf 
+snprintf 
+sprintf 
+sscanf 
+tmpfile 
+tmpnam 
+ungetc 
+vprintf, vfprintf, vsprintf, and vsnprintf 
+vscanf, vfscanf, and vsscanf 
+
+String and Character Functions
+
+
+
+isalnum 
+isalpha 
+isblank 
+iscntrl 
+isdigit 
+isgraph 
+
+TEAMFLY
+
+Team-Fly®
+
+islower 
+isprint 
+ispunct 
+isspace 
+isupper 
+isxdigit 
+memchr 
+memcmp 
+memcpy 
+memmove 
+memset 
+strcat 
+strchr 
+strcmp 
+strcoll 
+strcpy 
+strcspn 
+strerror 
+strlen 
+strncat 
+strncmp 
+strncpy 
+
+Page xiv
+
+strpbrk 
+strrchr 
+strspn 
+strstr 
+strtok 
+strxfrm 
+tolower 
+toupper 
+
+Mathematical Functions
+
+
+
+acos 
+acosh 
+asin 
+asinh 
+atan 
+atanh 
+atan 
+cbrt 
+ceil 
+copysign 
+cos 
+cosh 
+erf 
+
+erfc 
+exp 
+exp 
+expm 
+fabs 
+fdim 
+floor 
+fma 
+fmax 
+fmin 
+fmod 
+frexp 
+hypot 
+ilogb 
+ldexp 
+lgamma 
+llrint 
+llround 
+log 
+logp 
+
+Page xv
+
+log 
+log 
+logb 
+lrint 
+lround 
+modf 
+nan 
+nearbyint 
+nextafter 
+nexttoward 
+pow 
+remainder 
+remquo 
+rint 
+round 
+scalbln 
+scalbn 
+sin 
+sinh 
+sqrt 
+tan 
+tanh 
+tgamma 
+
+trunc 
+
+Time, Date, and Localization Functions
+
+
+
+asctime 
+clock 
+ctime 
+difftime 
+gmtime 
+localeconv 
+localtime 
+mktime 
+setlocale 
+strftime 
+time 
+
+Dynamic Allocation Functions
+
+
+
+calloc 
+free 
+malloc 
+realloc 
+
+Page xvi
+
+
+Utility Functions
+
+
+
+abort 
+abs 
+assert 
+atexit 
+atof 
+atoi 
+atol 
+atoll 
+bsearch 
+div 
+exit 
+_Exit 
+getenv 
+labs 
+llabs 
+ldiv 
+lldiv 
+longjmp 
+mblen 
+mbstowcs 
+mbtowc 
+
+qsort 
+raise 
+rand 
+setjmp 
+signal 
+srand 
+strtod 
+strtof 
+strtol 
+strtold 
+strtoll 
+strtoul 
+strtoull 
+system 
+va_arg, va_copy, va_start, and va_end 
+wcstombs 
+wctomb 
+
+Wide-Character Functions
+
+
+
+Wide-Character Classification Functions 
+Wide-Character I/O Functions 
+Wide-Character String Functions 
+
+Page xvii
+
+Wide-Character String Conversion Functions 
+Wide-Character Array Functions 
+Multibyte/Wide-Character Conversion Functions 
+
+Library Features Added by C
+
+
+
+The Complex Library 
+The Floating-Point Environment Library 
+The <stdint.h> Header 
+Integer Format Conversion Functions 
+Type-Generic Math Macros 
+The <stdbool.h> Header 
+Part IV
+Algorithms and Applications
+
+Sorting and Searching
+
+
+
+Sorting 
+Classes of Sorting Algorithms 
+Judging Sorting Algorithms 
+The Bubble Sort 
+Sorting by Selection 
+Sorting by Insertion 
+Improved Sorts 
+The Shell Sort 
+The Quicksort 
+
+Choosing a Sort 
+Sorting Other Data Structures 
+Sorting Strings 
+Sorting Structures 
+Sorting Random-Access Disk Files 
+Searching 
+Searching Methods 
+The Sequential Search 
+The Binary Search 
+
+Queues, Stacks, Linked Lists, and Trees
+
+
+
+Queues 
+The Circular Queue 
+Stacks 
+Linked Lists 
+Singly Linked Lists 
+Doubly Linked Lists 
+A Mailing List Example 
+Binary Trees 
+
+Page xviii
+
+
+Sparse Arrays
+
+
+
+Understanding the Need for Sparse Arrays 
+The Linked-List Sparse Array 
+Analysis of the Linked-List Approach 
+The Binary-Tree Approach to Sparse Arrays 
+Analysis of the Binary-Tree Approach 
+The Pointer-Array Approach to Sparse Arrays 
+Analysis of the Pointer-Array Approach 
+Hashing 
+Analysis of Hashing 
+Choosing an Approach 
+
+Expression Parsing and Evaluation
+
+
+
+Expressions 
+Dissecting an Expression 
+Expression Parsing 
+A Simple Expression Parser 
+Adding Variables to the Parser 
+Syntax Checking in a Recursive-Descent Parser 
+
+AI-Based Problem Solving
+
+
+
+Representation and Terminology 
+Combinatorial Explosions 
+
+TEAMFLY
+
+Team-Fly®
+
+Search Techniques 
+Evaluating a Search 
+A Graphic Representation 
+The Depth-First Search 
+Analysis of the Depth-First Search 
+The Breadth-First Search 
+Analysis of the Breadth-First Search 
+Adding Heuristics 
+The Hill-Climbing Search 
+Analysis of Hill Climbing 
+The Least-Cost Search 
+Analysis of the Least-Cost Search 
+Choosing a Search Technique 
+Finding Multiple Solutions 
+Path Removal 
+Node Removal 
+Finding the ''Optimal" Solution 
+Back to the Lost Keys 
+
+Page xix
+
+Part V
+Software Development Using C
+
+Building a Windows 2000 Skeleton
+
+
+
+Windows 2000 Programming Perspective 
+The Desktop Model 
+The Mouse 
+Icons, Bitmaps, and Graphics 
+Menus, Controls, and Dialog Boxes 
+The Win Application Programming Interface 
+Components of a Window 
+How Windows and Your Program Interact 
+Some Windows 2000 Application Basics 
+WinMain( ) 
+The Window Procedure 
+Window Classes 
+The Message Loop 
+Windows Data Types 
+A Windows 2000 Skeleton 
+Defining the Window Class 
+Creating a Window 
+The Message Loop 
+The Window Function 
+Definition File No Longer Needed 
+
+Naming Conventions 
+
+Software Engineering Using C
+
+
+
+Top-Down Design 
+Outlining Your Program 
+Choosing a Data Structure 
+Bulletproof Functions 
+Using MAKE 
+Using Macros in MAKE 
+Using an Integrated Development Environment 
+
+Efficiency, Porting, and Debugging
+
+
+
+Efficiency 
+The Increment and Decrement Operators 
+Using Register Variables 
+Pointers Vs. Array Indexing 
+Use of Functions 
+
+Page xx
+
+Porting Programs 
+Using #define 
+Operating-System Dependencies 
+Differences in Data Sizes 
+Debugging 
+Order-of-Evaluation Errors 
+Pointer Problems 
+Interpreting Syntax Errors 
+One-Off Errors 
+Boundary Errors 
+Function Prototype Omissions 
+Argument Errors 
+Stack Overruns 
+Using a Debugger 
+Debugging Theory in General 
+Part VI
+A C Interpreter
+
+A C Interpreter
+
+
+
+The Practical Importance of Interpreters 
+The Little C Specifications 
+Some Little C Restrictions 
+Interpreting a Structured Language 
+An Informal Theory of C 
+
+C Expressions 
+Evaluating Expressions 
+The Expression Parser 
+Reducing the Source Code to Its Components 
+The Little C Recursive-Descent Parser 
+The Little C Interpreter 
+The Interpreter Prescan 
+The main( ) Function 
+The interp_block( ) Function 
+Handling Local Variables 
+Calling User-Defined Functions 
+Assigning Values to Variables 
+Executing an if Statement 
+Processing a while Loop 
+Processing a do-while Loop 
+The for Loop 
+The Little C Library Functions 
+Compiling and Linking the Little C Interpreter 
+
+Page xxi
+
+Demonstrating Little C 
+Improving Little C 
+Expanding Little C 
+Adding New C Features 
+Adding Ancillary Features 
+Index
